@@ -32,3 +32,14 @@
 /plugin marketplace add jh84kim-del/tools
 /plugin install playwright@tools
 ```
+
+## youtube-agent
+
+[Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) (Jake Schincariol, MIT) 플러그인 1.0.0의 보관용 사본입니다. `youtube-agent/LICENSE`를 참고하세요. 원본 커밋: `a2feb2104981a375ffd4f87ee04f4f5344ac43c6`
+
+일부 스킬은 Python이 필요합니다.
+
+```
+/plugin marketplace add jh84kim-del/tools
+/plugin install youtube-agent@tools
+```

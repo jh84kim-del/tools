@@ -19,6 +19,11 @@
       "name": "playwright",
       "description": "Microsoft Playwright MCP server (runs @playwright/mcp via npx).",
       "source": "./playwright"
+    },
+    {
+      "name": "youtube-agent",
+      "description": "Copy of Jake Schincariol's YouTube agent skills (MIT).",
+      "source": "./youtube-agent"
     }
   ]
 }
