@@ -23,3 +23,12 @@
 /plugin marketplace add jh84kim-del/tools
 /plugin install claudex-loop@tools
 ```
+
+## playwright (MCP)
+
+[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) (Apache-2.0) 0.0.88을 `npx`로 실행하는 설정입니다. 원본 코드는 담지 않았고, 처음 실행할 때 npm에서 내려받습니다. Node.js가 필요합니다.
+
+```
+/plugin marketplace add jh84kim-del/tools
+/plugin install playwright@tools
+```

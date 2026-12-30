@@ -14,6 +14,11 @@
       "name": "claudex-loop",
       "description": "Copy of Chase AI's claudex-loop / Council plugin (MIT).",
       "source": "./claudex-loop"
+    },
+    {
+      "name": "playwright",
+      "description": "Microsoft Playwright MCP server (runs @playwright/mcp via npx).",
+      "source": "./playwright"
     }
   ]
 }

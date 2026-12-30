@@ -1,0 +1,5 @@
+{
+  "name": "playwright",
+  "description": "Runs Microsoft's Playwright MCP server (@playwright/mcp) through npx.",
+  "version": "0.0.88"
+}
