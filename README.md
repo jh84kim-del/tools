@@ -43,3 +43,14 @@
 /plugin marketplace add jh84kim-del/tools
 /plugin install youtube-agent@tools
 ```
+
+## hyperframes
+
+[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (HeyGen, Apache-2.0) 플러그인 0.10.82의 보관용 사본입니다. `hyperframes/LICENSE`와 `hyperframes/CREDITS.md`를 참고하세요. 원본 커밋: `5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec`
+
+영상 렌더링에는 Node.js 22 이상과 FFmpeg가 필요합니다.
+
+```
+/plugin marketplace add jh84kim-del/tools
+/plugin install hyperframes@tools
+```

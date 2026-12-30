@@ -24,6 +24,22 @@
       "name": "youtube-agent",
       "description": "Copy of Jake Schincariol's YouTube agent skills (MIT).",
       "source": "./youtube-agent"
+    },
+    {
+      "name": "hyperframes",
+      "description": "Copy of HeyGen's HyperFrames skills (Apache-2.0).",
+      "source": "./hyperframes",
+      "skills": [
+        "./hyperframes",
+        "./hyperframes-cli",
+        "./hyperframes-registry",
+        "./media-use",
+        "./reverse-any-video",
+        "./style-sampling",
+        "./figma",
+        "./slideshow",
+        "./remotion-to-hyperframes"
+      ]
     }
   ]
 }
