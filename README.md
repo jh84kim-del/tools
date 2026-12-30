@@ -12,3 +12,14 @@
 /plugin marketplace add jh84kim-del/tools
 /plugin install impeccable@tools
 ```
+
+## claudex-loop (Council)
+
+[chaseai-yt/claudex-loop](https://github.com/chaseai-yt/claudex-loop) (Chase AI, MIT) 플러그인 3.0.0의 보관용 사본입니다. `claudex-loop/LICENSE`를 참고하세요. 원본 커밋: `e254e9cb8c26b9974e1a835d37f5a91e75939c36`
+
+실행에는 상대 모델의 CLI(예: Codex CLI)와 로그인이 필요합니다.
+
+```
+/plugin marketplace add jh84kim-del/tools
+/plugin install claudex-loop@tools
+```

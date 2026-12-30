@@ -1,12 +1,19 @@
 {
   "name": "tools",
   "description": "Personal plugin archive.",
-  "owner": { "name": "jh84kim-del" },
+  "owner": {
+    "name": "jh84kim-del"
+  },
   "plugins": [
     {
       "name": "impeccable",
       "description": "Copy of Paul Bakaus's Impeccable design plugin (Apache-2.0).",
       "source": "./impeccable"
+    },
+    {
+      "name": "claudex-loop",
+      "description": "Copy of Chase AI's claudex-loop / Council plugin (MIT).",
+      "source": "./claudex-loop"
     }
   ]
 }
